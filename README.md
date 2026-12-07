@@ -4,13 +4,36 @@ A repository for learning, practicing, and documenting Artificial Intelligence c
 
 ## Repository status
 
-This repository is currently an empty starter repository. No application source code, authentication implementation, or project-specific documentation has been added yet.
+This is an **early-stage starter repository**. Project source code, datasets, and executable examples have not been added yet. The sections below describe the intended learning scope, not features that are already implemented.
+
+## Goals
+
+- Build a clear understanding of core Artificial Intelligence concepts.
+- Practice concepts through small, well-documented code examples.
+- Keep notes, experiments, and useful learning resources organized.
+- Track progress as the repository grows.
+
+## Planned learning areas
+
+The repository may grow to include the following topics:
+
+| Area | Planned focus |
+|---|---|
+| AI fundamentals | What AI is, its history, applications, and limitations |
+| Python foundations | Syntax, functions, data structures, and useful libraries |
+| Data preparation | Working with datasets, cleaning, and basic exploration |
+| Machine Learning | Supervised and unsupervised learning concepts |
+| Model evaluation | Training/testing, metrics, and avoiding overfitting |
+| Deep Learning | Neural network fundamentals |
+| Practical projects | Small experiments that apply the concepts |
+
+These are planned areas only; they should not be interpreted as completed modules.
 
 ## Authentication
 
-There is currently no authentication flow to document because the repository does not contain application code.
+There is currently no authentication flow to document because this repository does not contain application code.
 
-In particular, this repository does not currently demonstrate:
+In particular, the repository does not currently demonstrate:
 - User registration or login components
 - Authentication API routes or controllers
 - Password hashing or credential verification
@@ -18,27 +41,45 @@ In particular, this repository does not currently demonstrate:
 - Authentication middleware or protected routes
 - Token storage, refresh, or logout handling
 
-These features should only be documented here after they are implemented in the project. Do not add real passwords, API keys, access tokens, or other secrets to this repository.
+Authentication and security details should be documented here only if those features are implemented in a future application. Never commit real passwords, API keys, access tokens, or other secrets.
 
 ## Getting started
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/archi-kumari30/Artifical-Intelligence.git
-   ```
-2. Open the project folder:
-   ```bash
-   cd Artifical-Intelligence
-   ```
-3. Add your project files and update this README with the actual setup instructions, technologies, features, and usage examples.
+Clone the repository:
 
-## Future documentation
+```bash
+git clone https://github.com/archi-kumari30/Artifical-Intelligence.git
+cd Artifical-Intelligence
+```
 
-As the project grows, this README can be expanded with:
-- Project overview and objectives
-- Technologies and libraries used
-- Folder structure
-- Installation and setup instructions
-- Usage examples
-- Authentication and security design (if implemented)
-- Screenshots and contribution guidelines
+At this stage, the repository is documentation-only. As code examples are added, each topic should include any required setup instructions and dependencies.
+
+## Suggested structure
+
+The following is a suggested structure for future contributions, not a description of files that currently exist:
+
+```text
+Artifical-Intelligence/
+├── README.md
+├── fundamentals/
+├── python-basics/
+├── machine-learning/
+├── deep-learning/
+├── projects/
+└── resources/
+```
+
+## How to contribute to this repository
+
+1. Choose a topic or a small experiment.
+2. Add code with clear, beginner-friendly comments where useful.
+3. Include a short explanation of the concept and how to run the example.
+4. Keep datasets small or link to their source instead of committing large files.
+5. Never include credentials, private data, or generated environment files.
+
+## Future improvements
+
+- Add topic-wise notes and runnable examples.
+- Include sample datasets or links to public datasets.
+- Document dependencies and reproducible setup steps.
+- Add project results and screenshots when practical examples are available.
